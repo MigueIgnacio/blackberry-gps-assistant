@@ -1,0 +1,281 @@
+{
+  "status": "success",
+  "data": {
+    "id": 1,
+    "code": "RUTA_MADERA",
+    "name": "Ruta de la Madera",
+    "source": null,
+    "created_at": "2025-07-07 15:45:38",
+    "route": {
+      "id": 266,
+      "lat": -36.97957,
+      "lng": -72.9896,
+      "code": "RM",
+      "name": "RM",
+      "color": "#ff0000",
+      "shape": "lineString",
+      "radius": 0,
+      "osrm_data": {
+        "code": "Ok",
+        "routes": [
+          {
+            "legs": [
+              {
+                "steps": [
+                  {
+                    "ref": "156",
+                    "mode": "driving",
+                    "name": "Ruta de la Madera",
+                    "weight": 290,
+                    "distance": 4862.2,
+                    "duration": 290,
+                    "geometry": "hqu`F~wn|LFOJ}@DcA?aBMuDC_B?kAYiJCgA@}@FeAt@mJDmA@iACmCC{BUuSEeBIcBeCca@Eq@Cq@Ak@?i@?i@FiBFs@~@_LBWJmAFy@Di@hA{M^aF^eFJaAV_BR}@^gAVi@`@o@h@q@j@i@l@c@p@]v@[~@Sv@E|@?v@Dv@LlAZbGfC`Bt@t@b@d@ZbB|A|B|BtClDnAbBjTn\\~AzBz@dApD~DrA`B~@pA|@|AvAtC",
+                    "maneuver": {
+                      "type": "depart",
+                      "location": [
+                        -72.989596,
+                        -36.979574
+                      ],
+                      "modifier": "right",
+                      "bearing_after": 121,
+                      "bearing_before": 0
+                    },
+                    "driving_side": "right",
+                    "intersections": [
+                      {
+                        "out": 0,
+                        "entry": [
+                          true
+                        ],
+                        "bearings": [
+                          121
+                        ],
+                        "location": [
+                          -72.989596,
+                          -36.979574
+                        ]
+                      },
+                      {
+                        "in": 2,
+                        "out": 1,
+                        "entry": [
+                          false,
+                          true,
+                          false
+                        ],
+                        "bearings": [
+                          75,
+                          105,
+                          285
+                        ],
+                        "location": [
+                          -72.966065,
+                          -36.97926
+                        ]
+                      },
+                      {
+                        "in": 2,
+                        "out": 0,
+                        "entry": [
+                          true,
+                          true,
+                          false
+                        ],
+                        "bearings": [
+                          105,
+                          120,
+                          285
+                        ],
+                        "location": [
+                          -72.965948,
+                          -36.979278
+                        ]
+                      },
+                      {
+                        "in": 2,
+                        "out": 1,
+                        "entry": [
+                          false,
+                          true,
+                          false
+                        ],
+                        "bearings": [
+                          0,
+                          105,
+                          285
+                        ],
+                        "location": [
+                          -72.965556,
+                          -36.979338
+                        ]
+                      },
+                      {
+                        "in": 2,
+                        "out": 0,
+                        "entry": [
+                          true,
+                          false,
+                          false,
+                          true
+                        ],
+                        "bearings": [
+                          105,
+                          165,
+                          285,
+                          345
+                        ],
+                        "location": [
+                          -72.965273,
+                          -36.979381
+                        ]
+                      },
+                      {
+                        "in": 1,
+                        "out": 0,
+                        "entry": [
+                          true,
+                          false,
+                          true
+                        ],
+                        "bearings": [
+                          105,
+                          285,
+                          330
+                        ],
+                        "location": [
+                          -72.965064,
+                          -36.979413
+                        ]
+                      },
+                      {
+                        "in": 2,
+                        "out": 0,
+                        "entry": [
+                          true,
+                          true,
+                          false
+                        ],
+                        "bearings": [
+                          105,
+                          195,
+                          285
+                        ],
+                        "location": [
+                          -72.962683,
+                          -36.979775
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "ref": "156",
+                    "mode": "driving",
+                    "name": "Ruta de la Madera",
+                    "weight": 0,
+                    "distance": 0,
+                    "duration": 0,
+                    "geometry": "tqx`Fn~j|L",
+                    "maneuver": {
+                      "type": "arrive",
+                      "location": [
+                        -72.970161,
+                        -36.994989
+                      ],
+                      "modifier": "left",
+                      "bearing_after": 0,
+                      "bearing_before": 234
+                    },
+                    "driving_side": "right",
+                    "intersections": [
+                      {
+                        "in": 0,
+                        "entry": [
+                          true
+                        ],
+                        "bearings": [
+                          54
+                        ],
+                        "location": [
+                          -72.970161,
+                          -36.994989
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "weight": 290,
+                "summary": "Ruta de la Madera",
+                "distance": 4862.2,
+                "duration": 290
+              }
+            ],
+            "weight": 290,
+            "distance": 4862.2,
+            "duration": 290,
+            "geometry": "hqu`F~wn|LFOJ}@DcA?aBMuDC_B?kAYiJCgA@}@FeAt@mJDmA@iACmCC{BUuSEeBIcBeCca@Eq@Cq@Ak@?i@?i@FiBFs@~@_LBWJmAFy@Di@hA{M^aF^eFJaAV_BR}@^gAVi@`@o@h@q@j@i@l@c@p@]v@[~@Sv@E|@?v@Dv@LlAZbGfC`Bt@t@b@d@ZbB|A|B|BtClDnAbBjTn\\~AzBz@dApD~DrA`B~@pA|@|AvAtC",
+            "weight_name": "routability"
+          }
+        ],
+        "waypoints": [
+          {
+            "hint": "PAAZgF0AGYAFAAAAFgAAALAEAAAVBAAAZk_yQH8E50ECp-ZEj0u6RAUAAAAWAAAAsAQAABUEAAAUAgAAZESm-4q8y_3AQ6b7sLvL_RgA3xJ-cXoU",
+            "name": "Ruta de la Madera",
+            "distance": 28.258167,
+            "location": [
+              -72.989596,
+              -36.979574
+            ]
+          },
+          {
+            "hint": "_P8YgGsAGYAuAAAAAgAAADMFAAD_AwAAIXylQq0_8D_j0RNFHcfiRC4AAAACAAAAMwUAAP8DAAAUAgAAT5Cm-1OAy_3hkKb7s3_L_SIAnw5-cXoU",
+            "name": "Ruta de la Madera",
+            "distance": 22.006368,
+            "location": [
+              -72.970161,
+              -36.994989
+            ]
+          }
+        ]
+      }
+    },
+    "carriers": [
+      {
+        "id": 304,
+        "code": "76198737-2",
+        "name": "OWL",
+        "email": "sac@owlchile.cl",
+        "phone": null,
+        "office_id": null,
+        "business_name": "OWL CHILE",
+        "legal_representative_rut": "76198737-2",
+        "legal_representative_name": "OWL CHILE"
+      }
+    ],
+    "stop_start": {
+      "id": 263,
+      "lat": -36.99601,
+      "lng": -72.97093,
+      "code": "INICIO",
+      "name": "INICIO",
+      "path": [],
+      "color": "#ff0000",
+      "shape": "circle",
+      "radius": 342.38768716675
+    },
+    "stop_end": {
+      "id": 264,
+      "lat": -36.97966,
+      "lng": -72.98839,
+      "code": "FIN",
+      "name": "FIN",
+      "path": [],
+      "color": "#ff0000",
+      "shape": "circle",
+      "radius": 603.84909145128
+    },
+    "steps": [],
+    "speeds": [],
+    "stops": [],
+    "load_type_ids": "[]"
+  }
+}
